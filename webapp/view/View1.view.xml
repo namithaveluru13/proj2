@@ -1,0 +1,44 @@
+<mvc:View
+    controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Material Data">
+        <content>
+
+            <Table
+                id="idTable"
+                items="{/MaterialdataSet}">
+
+                <columns>
+                    <Column>
+                        <Text text="Material ID"/>
+                    </Column>
+                    <Column>
+                        <Text text="Type"/>
+                    </Column>
+                    <Column>
+                        <Text text="Group"/>
+                    </Column>
+                    <Column>
+                        <Text text="Industry"/>
+                    </Column>
+                </columns>
+
+                <items>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="{Matnr}"/>
+                            <Text text="{Mtart}"/>
+                            <Text text="{Matkl}"/>
+                            <Text text="{Mbrsh}"/>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+
+            </Table>
+
+        </content>
+    </Page>
+
+</mvc:View>
